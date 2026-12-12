@@ -6,6 +6,15 @@
 
 **Reading the labels:** “release” means a published Xbox build is documented, not that the whole game is bug-free. “Distributed” means an XBE/ISO, an explicit author launch post, or an Xbox dashboard package listing. “Source / build” means the Xbox implementation or target is public; no verified standalone download is being promised. “Prototype” is not counted as a finished game. “Archived” means there is a named Xbox project, credited author and dated version record; old links can be dead. No ROMs, retail assets or game binaries are linked directly here.
 
+## Suggest a port or update an entry
+
+Use [Suggest a port or update an entry](https://github.com/GTTeancum/original-xbox-ports/issues/new?template=port-submission.yml). No pull request needed.
+
+- **Add a port:** Give the game and project name, its current status, and a link showing that it targets the original (2001) Xbox.
+- **Update an entry:** Name the exact project listed here and say what changed, such as a new release, a status correction, or a replacement for a dead link. Include a source for the change.
+
+Search [existing issues](https://github.com/GTTeancum/original-xbox-ports/issues?q=is%3Aissue) first and add evidence to an existing report if there is one. A project page, release announcement, developer post, or archived release note is useful. Please file one project per issue and don't attach ROMs, BIOS files, or retail game assets.
+
 ## Project-backed ports
 
 | Game or engine | Xbox status | Project / evidence | Notes |

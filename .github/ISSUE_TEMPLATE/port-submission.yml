@@ -1,0 +1,37 @@
+name: Suggest a port or update an entry
+description: Add a missing original Xbox port or report a change to an existing entry.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search [existing issues](https://github.com/GTTeancum/original-xbox-ports/issues?q=is%3Aissue) first. Use one issue per project. This catalog covers the original (2001) Xbox, not Xbox 360 or newer consoles. Please do not attach ROMs, BIOS files, or retail assets.
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request type
+      options:
+        - Add a missing port
+        - Update an existing entry
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: Game and project name
+      description: Use the exact catalog name for an update. Include the project or porter if there are multiple ports of the same game.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should the catalog say?
+      description: For a new entry, describe the current status (release, source-only, prototype, or archival). For an update, say what changed and what should replace the current entry.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source links
+      description: Link a project page, release, developer post, or archive that shows the original Xbox target or backs up the change. For a dead link, include its old URL and a replacement or archive if available.
+    validations:
+      required: true

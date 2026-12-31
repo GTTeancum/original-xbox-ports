@@ -25,13 +25,13 @@ body:
     id: details
     attributes:
       label: What should the catalog say?
-      description: For a new entry, describe the current status (release, source-only, prototype, or archival). For an update, say what changed and what should replace the current entry.
+      description: For a new entry, describe the public Xbox release status (including alpha or beta) and installation requirements. For an update, say what changed and what should replace the current entry.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
       label: Source links
-      description: Link a project page, release, developer post, or archive that shows the original Xbox target or backs up the change. For a dead link, include its old URL and a replacement or archive if available.
+      description: For a new entry, link a public original Xbox release or supported installer that produces a playable Xbox build. For an update, link evidence for the change. For a dead link, include its old URL and a replacement or archive if available.
     validations:
       required: true
